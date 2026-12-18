@@ -1,0 +1,79 @@
+configuration {
+    modi: "drun,run";
+    show-icons: true;
+    font: "DejaVu Sans Mono 11";
+    drun-display-format: "{name}";
+    display-drun: "APERTURE //";
+}
+
+* {
+    bg: rgba(11, 9, 7, 0.50);
+    bg-alt: rgba(217, 126, 0, 0.25);
+    fg: #c89d66;
+    fg-bright: #ffb84d;
+    accent: #d97e00;
+    border-col: #d97e00;
+    background-color: transparent;
+    text-color: @fg;
+}
+
+window {
+    width: 480px;
+    background-color: @bg;
+    border: 1px solid;
+    border-color: @border-col;
+    border-radius: 12px;
+    padding: 14px;
+}
+
+mainbox {
+    spacing: 10px;
+}
+
+inputbar {
+    children: [prompt, entry];
+    spacing: 8px;
+    padding: 8px 12px;
+    border: 1px solid;
+    border-color: rgba(217, 126, 0, 0.45);
+    border-radius: 8px;
+}
+
+prompt {
+    text-color: @accent;
+    font: "DejaVu Sans Mono Bold 11";
+}
+
+entry {
+    text-color: @fg-bright;
+    placeholder: "Query Enrichment Database...";
+    placeholder-color: rgba(200, 157, 102, 0.45);
+}
+
+listview {
+    lines: 7;
+    spacing: 4px;
+    scrollbar: false;
+}
+
+element {
+    padding: 8px 10px;
+    border-radius: 8px;
+}
+
+element normal.normal, element alternate.normal {
+    background-color: transparent;
+    text-color: @fg;
+}
+
+element selected.normal {
+    background-color: @bg-alt;
+    text-color: @fg-bright;
+    border: 1px solid;
+    border-color: @border-col;
+}
+
+element-icon {
+    size: 20px;
+    margin: 0 8px 0 0;
+}

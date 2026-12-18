@@ -1,0 +1,50 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 34,
+    "margin-top": 6,
+    "margin-left": 10,
+    "margin-right": 10,
+    "spacing": 6,
+
+    "modules-left": ["hyprland/workspaces"],
+    "modules-center": [],
+    "modules-right": ["temperature", "disk", "network", "pulseaudio", "clock", "custom/power"],
+
+    "hyprland/workspaces": {
+        "format": "{name}",
+        "on-click": "activate"
+    },
+    "temperature": {
+        "format": " {temperatureC}°C",
+        "critical-threshold": 80
+    },
+    "disk": {
+        "interval": 30,
+        "format": " {percentage_used}%",
+        "paths": ["/"]
+    },
+    "network": {
+        "format-wifi": "",
+        "format-ethernet": "",
+        "format-disconnected": "",
+        "tooltip-format": "{essid} ({ipaddr})"
+    },
+    "pulseaudio": {
+        "format": " {volume}%",
+        "format-muted": "",
+        "on-click": "playerctl play-pause",
+        "on-click-right": "pactl set-sink-mute @DEFAULT_SINK@ toggle",
+        "on-scroll-up": "playerctl next",
+        "on-scroll-down": "playerctl previous"
+    },
+    "clock": {
+        "format": " {:%H:%M}",
+        "tooltip-format": "{:%A, %d %B %Y}"
+    },
+    "custom/power": {
+        "format": "",
+        "tooltip": false,
+        "on-click": "/home/maru/.config/waybar/powermenu.sh"
+    }
+}

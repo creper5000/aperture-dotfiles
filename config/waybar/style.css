@@ -1,0 +1,42 @@
+* {
+    font-family: "DejaVu Sans Mono", "Symbols Nerd Font", "Font Awesome 6 Free";
+    font-size: 13px;
+    border: none;
+    border-radius: 10px;
+}
+
+window#waybar {
+    background: transparent;
+}
+
+#workspaces, #clock, #temperature, #disk, #network, #pulseaudio, #custom-power {
+    background: rgba(18, 14, 8, 0.78);
+    color: #ffb84d;
+    border: 1px solid rgba(217, 126, 0, 0.6);
+    padding: 0 12px;
+}
+
+#workspaces {
+    padding: 0 6px;
+}
+
+#workspaces button {
+    color: #c89d66;
+    padding: 0 8px;
+    background: transparent;
+}
+
+#workspaces button.active {
+    color: #120e08;
+    background: #ff9a00;
+    font-weight: bold;
+}
+
+#custom-power {
+    color: #ff7733;
+}
+
+#custom-power:hover {
+    background: #ff5500;
+    color: #120e08;
+}
